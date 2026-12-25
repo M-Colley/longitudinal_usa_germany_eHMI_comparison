@@ -20,7 +20,7 @@ names(main_df)
 
 
 # participant 4 got sick
-main_df <- subset(main_df, userID!=4)
+main_df <- subset(main_df, probandenID != 4)
 
 
 # Make sure the subject column is a factor
